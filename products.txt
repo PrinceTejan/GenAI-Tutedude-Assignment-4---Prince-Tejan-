@@ -1,0 +1,3 @@
+a      1 Rs
+s      2 Rs
+d      3 Rs
